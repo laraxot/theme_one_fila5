@@ -21,12 +21,7 @@ per il tema One; non introduce una seconda fonte di verita'.
 ## Struttura
 
 - [`bmad/`](./bmad/) — dossier BMAD, guide, report e pianificazione.
-<<<<<<< HEAD
 - [`stories/`](./stories/) — story BMAD del tema (unica cartella, ADR Xot 0059).
-=======
-- [`bmad/stories/`](./bmad/stories/) — story BMAD del tema.
-- [`stories/`](./stories/) — story feature storiche.
->>>>>>> laraxot/dev
 - [`wiki/`](./wiki/) — concetti, regole, fonti e roadmap.
 - [`architecture/`](./architecture/) — ingresso alle decisioni architetturali.
 - `epics/` e `roadmap/` — cartelle vuote, mantenute per compatibilita'.

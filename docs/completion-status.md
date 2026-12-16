@@ -41,8 +41,4 @@ Problemi trasversali (valgono per tutto il progetto): vedi `project-completion-s
 | backlog | ['Staff portal: read-only Scheda view'](docs/stories/3.6.staff-portal-readonly-view.story.md) |
 | backlog | [Evaluation criteria publish (staff portal visibility)](docs/stories/4.4.evaluation-criteria-publish.story.md) |
 | backlog | ['Transparent scoring: staff see scores + criteria mapping'](docs/stories/4.5.transparent-scoring-view.story.md) |
-<<<<<<< HEAD
 | active | [navigationicon themes audit.story](docs/stories/0006-navigationicon-themes-audit.story.md) |
-=======
-| active | [navigationicon themes audit.story](docs/bmad/stories/navigationicon-themes-audit.story.md) |
->>>>>>> laraxot/dev
