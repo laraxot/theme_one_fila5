@@ -15,11 +15,8 @@
                     @endif
                     @if(isset($item['value']))
                         <dd style="color: #1f2937; font-family: monospace; background: white; padding: 2px 4px; border-radius: 2px; margin: 0;">
-                            @if(str_contains($item['value'], '{{') && str_contains($item['value'], '}}'))
-                                {!! \Illuminate\Support\Facades\Blade::render($item['value']) !!}
-                            @else
-                                {{ $item['value'] }}
-                            @endif
+                            {{-- Mai Blade::render() su un contenuto: chi lo scrive eseguirebbe PHP sul server --}}
+                            {{ $item['value'] }}
                         </dd>
                     @endif
                 </div>
