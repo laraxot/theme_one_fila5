@@ -1,53 +1,42 @@
-# One: il tema che trasforma complessita in vantaggio operativo
+# One — scheletro tema Laraxot
 
-One theme for Laraxot: minimal theme skeleton for future frontend development and customization.
+Scheletro di tema frontend minimale per Laraxot: struttura e convenzioni pronte, nessuna catena di build da mantenere finché il progetto non ne ha bisogno.
 
-## Perche guardarlo adesso
+## Perché esiste
 
-- Riduce attrito operativo con convenzioni Laraxot gia pronte.
-- Porta documentazione, release e changelog nello stesso flusso verificabile.
-- Aiuta team e agenti AI a capire subito scopo, confini e prossime mosse.
-- E pensato per crescere: semantic versioning, auto release e changelog automatico sono gia configurati.
+Serve a iniziare un tema nuovo senza trascinarsi Vite/Tailwind quando non servono ancora: si parte leggeri e si aggiunge la build solo quando il frontend cresce.
 
-## Cosa promette
+## Cosa fa
 
-Questo tema non e solo codice: e una vetrina operativa. Mostra dove intervenire, cosa leggere, come rilasciare e come mantenere alta la confidenza tecnica.
+- Struttura base `app/`, `resources/`, `public/`, `lang/`, `docs/`.
+- Nessun `package.json` né config Vite/Tailwind in root: niente build frontend da eseguire.
+- Changelog e release automation configurati (`.releaserc.json`, `CHANGELOG.md`).
 
-## Release automation
+## Confini — cosa non fa
 
-- Workflow: [Semantic Release](./.github/workflows/semantic-release.yml)
-- Config: [.releaserc.json](./.releaserc.json)
-- Changelog: [changelog.md](./changelog.md)
+- Non è un tema finito con componenti pronti: è uno scheletro da specializzare.
+- Non contiene logica di dominio né pagine di progetto.
+- Per un frontend completo con Tailwind/Vite/Flowbite vedere il tema Zero.
 
+## Stack e requisiti
 
-## Documentazione tecnica
+- PHP ^8.3 (`composer.json`: `laraxot/theme_one`, MIT).
+- Applicazione Laravel/Filament 5 ospite dell’ecosistema Laraxot.
 
-- [Indice docs](./docs/README.md) — mappa knowledge base locale (wiki, audit, regole)
+## Installazione e uso
 
-## Documentazione essenziale
+Si monta come tema dentro un’applicazione Laraxot e si personalizzano viste e asset in `resources/`. Nessun comando di build previsto allo stato attuale.
 
-- [Second brain locale](./docs/wiki/index.md)
-- [Audit ridondanza](./docs/code-redundancy-audit.md)
-- [Protocollo confidenza](./docs/agent-confidence-protocol.md)
-- [Disciplina agenti](./docs/agent-edit-discipline.md)
-- [Advanced Manage Related Records](./docs/advanced-manage-related-records.md)
-- [Architecture Rules](./docs/architecture-rules.md)
-- [Charts Integration](./docs/charts-integration.md)
-- [Code Quality Tools](./docs/code-quality-tools.md)
-- [Common Errors](./docs/common-errors.md)
-- [Docs Archive Policy](./docs/docs-archive-policy.md)
+## Documentazione
 
-## Scopo e confini
+Documentazione in `docs/`; changelog in `CHANGELOG.md`.
 
-One è il tema di sviluppo locale: la stessa superficie di Zero, servita su `localhost`
-(`config/localhost/xra.php:10`), senza la catena di build che la produrrebbe — non ha
-`vite.config.js`, `tailwind.config.js`, `package.json` né `theme.json`. Tutti gli host
-reali usano Zero. Misurato il 2026-09-02: i 20 file Blade di One sono **byte a byte
-identici** a quelli di Zero (0 differenze, 0 file esclusivi), e `resources/css/` contiene
-42 file spuri `xotcov-*.css` / `dfa-*.css` che contengono solo `a{}`.
+## Sviluppo
 
-Misure e cinque mosse concrete: [`docs/scopo.md`](./docs/scopo.md).
+- Branch di lavoro: `dev`.
+- Prima di modificare: leggere `docs/` se presente e rispettare le convenzioni Laraxot (moduli grandi e chiari, niente duplicati di dominio).
+- Contributi via issue e pull request su GitHub, con descrizione del cambiamento e verifica effettuata.
 
-## Filosofia
+## Licenza
 
-Scopo prima del codice. DRY prima dell'orgoglio. KISS prima dell'astrazione. La release automatica non sostituisce il giudizio: lo rende tracciabile.
+MIT (dichiarata in `composer.json`).
