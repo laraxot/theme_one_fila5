@@ -68,5 +68,5 @@ Catalogo dei contenuti curati della wiki locale. L'ingresso del tema resta
 - [Chart theme integration](./charts/theme-integration.md)
 - [Metodi duplicati — analisi condivisa](./shared-components/metodi-duplicati-analisi.md)
 - [Ridondanza — audit](./redundancy-audit.md)
-- [Ridondanza temi](./redundancy-audit-themes.md)
+- [Ridondanza temi](../digests/documenti-condensati.md)
 - [Cosa migliorare](./cosa-migliorare.md)

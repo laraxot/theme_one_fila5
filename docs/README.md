@@ -9,7 +9,7 @@ qmd: "Theme One documentazione BMAD wiki"
 
 Ingresso canonico alla documentazione del tema.
 
-- [Indice docs](./index.md)
+- Indice docs
 - [BMAD](./bmad/)
 - [Wiki](./wiki/)
 - [Stories](./stories/)

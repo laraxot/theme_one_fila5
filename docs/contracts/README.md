@@ -18,7 +18,7 @@ Se una vista diventasse un componente con classe, scrivere allora un `presentati
 
 ## File presenti
 
-- [INDEX.md](INDEX.md): registro operativo e backlog
+- INDEX.md: registro operativo e backlog
 
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 

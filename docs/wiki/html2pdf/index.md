@@ -2,8 +2,7 @@
 title: "html2pdf index — puntatore"
 type: reference
 updated: 2026-05-21
-related:
-  - "../../../../../Modules/Media/docs/html2pdf/index.md"
+related: []
 qmd: "one theme html2pdf index — puntatore index"
 ---
 
@@ -11,4 +10,4 @@ qmd: "one theme html2pdf index — puntatore index"
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [index.md](../../../../../Modules/Media/docs/html2pdf/index.md)
+→ index.md

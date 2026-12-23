@@ -12,7 +12,7 @@ qmd: "theme one bmad dossier architecture prd tech spec stories blueprint"
 # Dossier BMAD — Theme One
 
 Questo file e' l'ingresso della cartella `bmad/`; l'indice canonico del tema resta
-[`../index.md`](../index.md). Non duplicare qui l'inventario dei file.
+`../index.md`. Non duplicare qui l'inventario dei file.
 
 ## Documenti di lavoro
 
